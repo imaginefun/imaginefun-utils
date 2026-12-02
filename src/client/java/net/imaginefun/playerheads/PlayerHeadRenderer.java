@@ -162,10 +162,10 @@ public class PlayerHeadRenderer {
             matrixStack,
             RenderTypes.entityCutout(actualIdentifier),
             (pose, vertexConsumer) -> {
-                vertex(vertexConsumer, pose, -halfWidth, bottom, minU, 0, light, overlay);
-                vertex(vertexConsumer, pose, halfWidth, bottom, maxU, 0, light, overlay);
-                vertex(vertexConsumer, pose, halfWidth, top, maxU, 1, light, overlay);
-                vertex(vertexConsumer, pose, -halfWidth, top, minU, 1, light, overlay);
+                vertex(vertexConsumer, pose, -halfWidth, bottom, maxU, 1, light, overlay);
+                vertex(vertexConsumer, pose, halfWidth, bottom, minU, 1, light, overlay);
+                vertex(vertexConsumer, pose, halfWidth, top, minU, 0, light, overlay);
+                vertex(vertexConsumer, pose, -halfWidth, top, maxU, 0, light, overlay);
             }
         );
     }
